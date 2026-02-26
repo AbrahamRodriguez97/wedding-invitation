@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boda Ari & Uzi</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Forum&family=Petit+Formal+Script&family=Montserrat:wght@300;400;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header id="inicio" class="hero">
+        <img src="assets/esquina_superior_izq.png" class="deco top-left" aria-hidden="true">
+        <img src="assets/esquina_superior_der.png" class="deco top-right" aria-hidden="true">
+        <img src="assets/esquina_inferior_izq.png" class="deco bottom-left" aria-hidden="true">
+        <img src="assets/esquina_inferior_der.png" class="deco bottom-right" aria-hidden="true">
+
+        <div class="hero-content">
+            <h1 class="font-serif">Ari <br> & <br> Uzi</h1>
+            <button class="btn-primary" onclick="scrollToSection('fecha')">VER INVITACIÓN</button>
+        </div>
+    </header>
+
+    <section id="fecha" class="section-full-image">
+        <div class="content-overlay">
+            <h2 class="font-serif">Ari & Uzi</h2>
+            <p class="date font-script">28 / 12 / 25</p>
+            
+            <div class="music-container">
+                <button id="musicBtn" onclick="toggleMusic()">
+                    <img src="assets/nota.png" alt="Play Música">
+                </button>
+            </div>
+
+            <audio id="bgMusic" loop>
+                <source src="assets/cancion.mp3" type="audio/mpeg">
+                Tu navegador no soporta el elemento de audio.
+            </audio>
+            </div>
+    </section>
+
+    <section class="container gallery-grid">
+        <div class="photo-frame">
+            <img src="assets/2.jpeg" alt="Foto beso">
+        </div>
+        <div class="photo-frame">
+            <img src="assets/3.jpeg" alt="Foto caminar">
+        </div>
+    </section>
+
+    <section class="text-photo-split">
+        <div class="text-block">
+            <h2>NOS CASAMOS</h2>
+            <p><b>Después de grandes aventuras, viajes y muchos sueños e ilusiones, hemos decidido dar el siguiente paso en nuestro viaje juntos.</b></p>
+            <p><b>Nos encantaría que nos acompañaras a celebrar nuestro amor y compromiso eterno.</b></p>
+        </div>
+        <div class="image-block">
+            <img src="assets/4.jpeg" alt="Pareja blanco y negro">
+        </div>
+    </section>
+
+    <section class="container parents-section">
+        <div class="parents-card">
+            <h3>Padres de la novia</h3>
+            <p>María del Carmen</p>
+            <p>&</p>
+            <p>Francisco</p>
+        </div>
+        
+        <div class="rings-icon">
+            <img src="assets/anillos.png" alt="Anillos">
+        </div>
+
+        <div class="parents-card">
+            <h3>Padres del novio</h3>
+            <p>Juanita</p>
+            <p>&</p>
+            <p>Higinio</p>
+        </div>
+    </section>
+
+    <section class="container padrinos-section">
+        <div class="bouquet-icon">
+            <img src="assets/ramo.png" alt="Ramo">
+        </div>
+        <div class="padrinos-card">
+            <h3>Padrinos</h3>
+            <p>Verónica</p>
+            <p>&</p>
+            <p>Raúl</p>
+        </div>
+    </section>
+
+    <section class="parallax-divider">
+        <div class="parallax-content">
+            <h2 class="font-script" style="color: white; font-size: 3rem;">¡Te esperamos!</h2>
+        </div>
+    </section>
+
+    <section class="container details-grid">
+        <h2 class="section-title">ACERCA DE LA BODA</h2>
+        
+        <div class="details-row">
+            <div class="detail-item">
+                <img src="assets/iglesia.png" alt="Iglesia" class="icon">
+                <h3>Ceremonia</h3>
+                <p>Parroquia de San Cayetano</p>
+                <a href="https://maps.app.goo.gl/Sff9hq2bUoS73BRw6" target="_blank" class="btn-secondary">Ver ubicación</a>
+            </div>
+
+            <div class="detail-item">
+                <img src="assets/novios.png" alt="Recepción" class="icon">
+                <h3>Recepción</h3>
+                <p>Royal Rizzo</p>
+                <a href="https://maps.app.goo.gl/9cqr7FpipNYGG8wE9" target="_blank" class="btn-secondary">Ver ubicación</a>
+            </div>
+
+            <div class="detail-item">
+                <img src="assets/zapatos.png" alt="Zapatos" class="icon">
+                <h3>Código de Vestimenta</h3>
+                <p>Formal</p>
+                <small>(Todos los colores son bienvenidos, excepto blanco, beige, nude y similares)</small>
+            </div>
+        </div>
+    </section>
+
+    <section class="program-section">
+        <div class="program-header">
+            <h2 class="program-title">PROGRAMA</h2>
+            <p class="program-date">28 de Diciembre del 2025</p>
+        </div>
+        
+        <div class="program-grid">
+            <div class="time-slot">
+                <span>8:00 PM</span>
+                <h4>CEREMONIA RELIGIOSA</h4>
+                <p>Te recomendamos llegar unos minutos antes</p>
+            </div>
+            
+            <div class="time-slot">
+                <span>9:00 PM</span>
+                <h4>RECEPCIÓN</h4>
+                <p>El salón cuenta con valet parking ($100) y solicitarán tu nombre al ingresar</p>
+            </div>
+            
+            <div class="cheers-icon-mobile">
+                <img src="assets/copas.png" alt="Brindis">
+            </div>
+
+            <div class="time-slot">
+                <span>10:00 PM</span>
+                <h4>COCKTAIL & CENA</h4>
+                <p>Disfruta de bebidas refrescantes y de tomarte fotos con familia y amigos</p>
+            </div>
+            
+            <div class="time-slot">
+                <span>11:00 PM</span>
+                <h4>APERTURA DE PISTA</h4>
+                <p>Continuemos la noche con música y baile</p>
+            </div>
+        </div>
+        
+        <div class="program-footer">
+            <div class="cheers-icon-desktop">
+                <img src="assets/copas.png" alt="Brindis">
+            </div>
+            <p class="footer-note">Recomendamos llegar 30 minutos antes para tomarte fotos</p>
+        </div>
+    </section>
+
+    <section class="gift-section-split">
+        <div class="gift-text-side">
+            <h2 class="gift-title">LLUVIA DE SOBRES</h2>
+            <p class="gift-description">Tu compañía en nuestro matrimonio es el regalo más valioso, pero si deseas tener un detalle, agradeceremos un sobrecito con cariño.</p>
+            
+            <p class="gift-description">En el lugar, tendremos también sobres y un espacio con una cajita, en caso de qué desees colocar alguno ahí..</p>
+
+            
+            <div class="bank-details-block">
+                <p class="bank-info">O si lo deseas puedes hacerlo directo a nuestra cuenta:</p>
+                <p class="bank-info">Número de cuenta BBVA:</p>
+                <p class="bank-number-clean">121561561561</p>
+                <p class="bank-info">CLABE Interbancaria:</p>
+                <p class="bank-number-clean">xxx xxx xxxxxxxxxxx x</p>
+            </div>
+        </div>
+
+        <div class="gift-image-side">
+            <img src="assets/sobre.png" alt="Ilustración Sobres">
+        </div>
+    </section>
+
+    <section class="considerations-section">
+        <h2 id="anim-title" class="considerations-title">CONSIDERACIONES</h2>
+        
+        <p class="considerations-text">Queremos que vivan esta noche con total libertad. Por tal motivo, la recepción será únicamente para adultos. Gracias por su comprensión y por acompañarnos. <br><br>¡Los esperamos con alegría!</p>
+        
+        <img src="assets/novios_abrazo.png" alt="Dibujo pareja" class="footer-draw">
+    </section>
+
+    <section class="questions-section" id="rsvp">
+        
+        <div class="questions-content">
+            <h2>PREGUNTAS?</h2>
+            <p>Contáctanos si tienes dudas y confirma tu asistencia lo antes posible</p>
+            
+            <div class="whatsapp-header">
+                <span class="wa-text">WhatsApp</span>
+                <img src="assets/whatsapp.png" alt="Icono WhatsApp" class="wa-icon">
+            </div>
+
+            <div class="phone-list">
+                <a href="https://wa.me/5215511987439">56 xx xx xx xx</a>
+            </div>
+
+            <div class="countdown-container" id="countdown">
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <small>Días</small>
+                </div>
+                <div class="separator">:</div>
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <small>Horas</small>
+                </div>
+                <div class="separator">:</div>
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <small>Min.</small>
+                </div>
+                <div class="separator">:</div>
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <small>Seg</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="questions-image-container">
+            <img src="assets/5.jpeg" alt="Pareja">
+        </div>
+        
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <a href="https://teteocan.com/" target="_blank" class="footer-link">
+                Desarrollado por Teteocan Technologies - 2025
+            </a>
+            
+            <div class="social-icons">
+                <a href="https://www.facebook.com/people/Teteocan-Technologies/61565613882531/" target="_blank">
+                    <img src="assets/fb.png" alt="Facebook">
+                </a>
+                <a href="https://www.instagram.com/teteocan_technologies/" target="_blank">
+                    <img src="assets/ig.png" alt="Instagram">
+                </a>
+                <a href="https://wa.me/5215511987439" target="_blank">
+                    <img src="assets/whatsapp_footer.png" alt="WhatsApp">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
